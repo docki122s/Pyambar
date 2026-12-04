@@ -1,0 +1,47 @@
+__pycache__/
+*.pyc
+.venv/
+venv/
+# runtime data: database, uploads, certificates, keys, logs
+data/*
+!data/.gitkeep
+ghab/data/
+cloud-drive/data/
+*.db
+*.db-wal
+*.db-shm
+*.crt
+*.key
+service-run.bat
+# android build output / signing
+android/jvmtest/out/
+android/**/build/
+android/*.jks
+android/keystore.properties
+android/local.properties
+
+admin_password.txt
+**/admin_password.txt
+datasheet_password.txt
+**/datasheet_password.txt
+datasheet_auth.json
+
+# Local environment files and credentials
+.env
+.env.*
+!.env.example
+**/.env
+**/.env.*
+!**/.env.example
+*.pem
+*.p12
+*.pfx
+*.jks
+*.keystore
+*.log
+
+# Local editor / OS files
+.DS_Store
+Thumbs.db
+.idea/
+.vscode/
